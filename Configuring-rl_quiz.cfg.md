@@ -133,3 +133,24 @@ We now have this:
 "order" will define the type of questions we will get:
 - "random" generates random math questions
 - "manual" will let you write your own questions and answers
+
+"reward" will let you give rewards (with the On Round Start mode)
+
+## "random" order
+
+- min_individual is the minimum value a number can have. It can be set to a negative value.
+
+- max_individual is the maximum value a number can have.
+
+- min_amount is the minimum amount of numbers that will be in the math question
+
+- max_amount is the maximum amount of numbers that will be in the math question
+
+- type_ configs will allow or disallow these operations in the math question
+
+Pro tips:
+- Don't set the minimum and maximum values to huge numbers, keep them low
+
+- Don't set a higher number of values than 5! It gets hard quickly!
+
+- Set both min&max configs to the same number to only allow a specific number!
