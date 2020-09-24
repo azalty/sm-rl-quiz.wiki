@@ -4,7 +4,7 @@ To install rl_quiz, simply:
 
 - Extract the archive and drag and drop each folder in addons/sourcemod/ *(Folders' names should match.)*
 
-- Restart your server or load a new map for changes to take effect
+- Restart your server or load a new map for changes to take effect. This will load the plugin and create a new configuration file, located in cfg/sourcemod/
 
 That's all you have to do. But it's not over yet! You have to configure the plugin for it to work!
 
