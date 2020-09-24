@@ -2,7 +2,7 @@
 
 * **[Installing rl_quiz](https://github.com/rlevet/sm-rl-quiz/wiki/Installing-rl_quiz)**
 
-* **[[1/2] Configuring rl_quiz.cfg](https://github.com/rlevet/sm-rl-quiz/wiki/%5B1-2%5D-Configuring-rl_quiz.cfg)**
+* **[[1/2] Configuring rl_quiz.cfg](https://github.com/rlevet/sm-rl-quiz/wiki/Configuring-rl_quiz.cfg)**
 
 * **Compiling rl_quiz**
 
