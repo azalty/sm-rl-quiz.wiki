@@ -1,4 +1,4 @@
-To install rl_quiz, simply: download the [latest release version](https://github.com/rlevet/sm-rl-quiz/releases/latest).
+To install rl_quiz, simply:
 
 - Download the [latest release version](https://github.com/rlevet/sm-rl-quiz/releases/latest) (the zip file with a name, not the Source code!)
 
