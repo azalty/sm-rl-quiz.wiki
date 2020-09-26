@@ -1,6 +1,6 @@
 To install rl_quiz, simply:
 
-- Download the [latest release version](https://github.com/rlevet/sm-rl-quiz/releases/latest) (the zip file with a name, not the Source code!)
+- Download the [latest release version](https://github.com/rlevet/sm-rl-quiz/releases/latest) ( sm-rl-quiz-x.x.x.zip )
 
 - Extract the archive and drag and drop each folder in addons/sourcemod/ *(Folders' names should match.)*
 
