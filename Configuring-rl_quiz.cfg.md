@@ -192,3 +192,9 @@ Pro tips:
 "question2"			"This is a question with multiple good answers"
 "answer2"			"yes;maybe;for sure;yes!" // amazing!
 ```
+
+------------------------
+Aaannnnddd... we're done with rl_quiz.cfg!
+
+But there's more! [Check the next page, [2/2] Configuring plugin.rl_quiz.cfg!](https://github.com/rlevet/sm-rl-quiz/wiki/Configuring-plugin.rl_quiz.cfg)\
+I promise it's easier.
