@@ -11,4 +11,4 @@ To install rl_quiz, simply:
 
 That's all you have to do. But it's not over yet! You have to configure the plugin for it to work!
 
-To learn more about that, go to the next page!
+To learn more about that, [go to the next page!](https://github.com/rlevet/sm-rl-quiz/wiki/Configuring-rl_quiz.cfg)
