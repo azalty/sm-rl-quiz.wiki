@@ -154,3 +154,41 @@ Pro tips:
 - Don't set a higher number of values than 5! It gets hard quickly!
 
 - Set both min&max configs to the same number to only allow a specific number!
+
+## "manual" order
+
+- You can add up to 50 questions, just use this format:
+  - question+1 and answer+1  (for example "question4" and "answer4")
+
+- Questions&answers must start at '1' and increment by '1'.
+
+- You can add up to 15 different good answers for each question
+
+- Adding ';' allows for multiple answers. Following this logic, your normal answer cannot contain ';'.
+
+- Answers are NOT cap-sensitive on the user side, meaning that if answer is 'test', writing 'TEST' will be correct
+
+```c++
+"question1"			"What is the price of an AWP?"
+"answer1"			"4750;$4750;4750$"
+			
+"question2"			"This is a question with multiple good answers"
+"answer2"			"yes;maybe;for sure;yes!"
+			
+"question3"			"This question only has one good anwser!"
+"answer3"			"surely"
+```
+
+## What is '//' ?
+
+'//' means the rest of the line will be a comment, meaning that it will not be counted as code.
+
+```c++
+"question1"			"What is the price of an AWP?"
+// you can write anything!
+"answer1"			"4750;$4750;4750$"
+
+// and it will still work!
+"question2"			"This is a question with multiple good answers"
+"answer2"			"yes;maybe;for sure;yes!" // amazing!
+```
