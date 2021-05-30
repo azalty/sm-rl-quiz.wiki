@@ -1,4 +1,4 @@
-After making sure you did everything in [Installing rl_quiz](https://github.com/rlevet/sm-rl-quiz/wiki/Installing-rl_quiz):
+After making sure you did everything in [Installing rl_quiz](https://github.com/azalty/sm-rl-quiz/wiki/Installing-rl_quiz):
 
 - Go to the Quiz configuration file, located in addons/sourcemod/configs/rl_quiz.cfg
 
@@ -196,5 +196,5 @@ Pro tips:
 ------------------------
 Aaannnnddd... we're done with rl_quiz.cfg!
 
-But there's more! [Check the next page, [2/2] Configuring plugin.rl_quiz.cfg!](https://github.com/rlevet/sm-rl-quiz/wiki/Configuring-plugin.rl_quiz.cfg)\
+But there's more! [Check the next page, [2/2] Configuring plugin.rl_quiz.cfg!](https://github.com/azalty/sm-rl-quiz/wiki/Configuring-plugin.rl_quiz.cfg)\
 I promise it's easier.
